@@ -1,6 +1,7 @@
 package com.indivaragroup;
 
 import com.indivaragroup.employee.v2.EmployeeServiceV2;
+import com.indivaragroup.employee.v3.EmployeeServiceV3;
 
 public class Main {
     public static void main(String[] args) {
@@ -17,7 +18,16 @@ public class Main {
         // remake project ini se clean mungkin code nya (diduplicate) yang dikumpulkan ya 2 ini before & after
         // jangan pakai stream dulu, pakai comparator, collection dll, sort list
 
-        EmployeeServiceV2 service = new EmployeeServiceV2();
+//        EmployeeServiceV2 service = new EmployeeServiceV2();
+//        service.sortByName();
+//        System.out.println();
+//        service.countByGender();
+//        System.out.println();
+//        service.countByAddress();
+//        System.out.println();
+//        service.sortBySalary();
+
+        EmployeeServiceV3 service = new EmployeeServiceV3();
         service.sortByName();
         System.out.println();
         service.countByGender();
